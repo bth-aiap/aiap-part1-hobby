@@ -4,6 +4,8 @@ This repository is the starter for **part 1: hobby projects** in the course AIAP
 
 ## Instructions for AI agents
 
+The student may be new to coding agents, the terminal and git. When they ask what a command or a change does, explain it plainly before they approve it.
+
 In this course the student is *required* to use AI, and to use it to the fullest. Help the student generate code, tests and documentation. Do not hold back.
 
 The point of the course is that the student can **generate, verify, test and validate** code. So, always:
@@ -27,7 +29,7 @@ The sections below are filled in by the student, with your help. Several of them
 
 Three course roles are defined as skills in `.claude/skills/`. When the student asks for one by name, follow that file exactly. If your harness does not load skills from that folder, read the file yourself.
 
-- **mentor** (`.claude/skills/mentor/SKILL.md`): shows where the student stands on the requirements, explains course concepts from their own code, rehearses the seminar.
+- **mentor** (`.claude/skills/mentor/SKILL.md`): welcomes a new student (`mentor start`), shows where the student stands on the requirements, explains course concepts from their own code, rehearses the seminar.
 - **client** (`.claude/skills/client/SKILL.md`): plays the person the project is for. Start it only when the student asks.
 - **saboteur** (`.claude/skills/saboteur/SKILL.md`): plants known defects on a local branch for the student to find. Start it only when the student asks.
 

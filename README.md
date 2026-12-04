@@ -1,6 +1,8 @@
 # part 1: hobby projects
 
-Startrepo för kursen AIAP (AI-accelererad programmering). Forka detta repo och klona din fork.
+Startrepo för del 1 i kursen AIAP (AI-accelererad programmering). Forka detta repo och klona din fork. Steg för steg-instruktioner finns på [kurswebbplatsen](https://bth-aiap.github.io/del0/in-i-harnessen/).
+
+När du har klonat: starta din kodagent i mappen och kör `/mentor start` (Claude Code) eller skriv "kör mentor start" (Codex, OpenCode).
 
 Repot är medvetet nästan tomt. Läs instruktionerna på kurssidan, och låt din AI-agent läsa `AGENTS.md` / `CLAUDE.md`. Koden genererar du själv, med AI.
 
@@ -10,7 +12,7 @@ Repot innehåller tre roller som din AI-agent kan spela. I Claude Code startar d
 
 | Roll | Kommando | Vad den gör |
 |---|---|---|
-| Mentor | `/mentor`, `/mentor seminar` | Visar var du står mot kraven K1–K9, förklarar utifrån din egen kod och övar seminariet med dig. Sätter inga betyg. |
+| Mentor | `/mentor start`, `/mentor`, `/mentor seminar` | Tar emot dig första gången, visar var du står mot kraven K1–K9, förklarar utifrån din egen kod och övar seminariet med dig. Sätter inga betyg. |
 | Kund | `/client brief`, `/client change`, `/client demo` | Spelar personen som projektet är till för. Du övar på att hitta krav, hantera en ändring och validera resultatet. |
 | Sabotör | `/saboteur plant`, `/saboteur reveal` | Planterar kända fel på en lokal gren. Du letar upp dem med din verifiering och får sedan facit. |
 
