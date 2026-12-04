@@ -23,6 +23,16 @@ The sections below are filled in by the student, with your help. Several of them
 - Keep every section honest and current. If something in this file is no longer true, fix it or flag it to the student.
 - The student must read and stand behind what is written here.
 
+### The course cast
+
+Three course roles are defined as skills in `.claude/skills/`. When the student asks for one by name, follow that file exactly. If your harness does not load skills from that folder, read the file yourself.
+
+- **mentor** (`.claude/skills/mentor/SKILL.md`): shows where the student stands on the requirements, explains course concepts from their own code, rehearses the seminar.
+- **client** (`.claude/skills/client/SKILL.md`): plays the person the project is for. Start it only when the student asks.
+- **saboteur** (`.claude/skills/saboteur/SKILL.md`): plants known defects on a local branch for the student to find. Start it only when the student asks.
+
+Never open or search files under `.saboteur/` unless you are running `saboteur reveal`. They hold the answer key to a round the student is still working on.
+
 ## Stakes for this part
 
 Low stakes. A failure mostly affects the student. The question to settle and be able to defend is what level of security and verification is *enough* for a hobby project. Do not gold-plate, but do not ignore obvious risks (secrets in the repo, unvalidated input, dependencies nobody has looked at). There is no code review in this part.
